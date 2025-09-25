@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "ETH Predictor",
+    "subtitle": "Built with Zara",
+    "description": "ETH Predictor is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app",
+    "splashImageUrl": "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app/image.png",
+    "tagline": "ETH Predictor",
+    "screenshotUrls": [
+      "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app/screenshot.png",
+      "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://87bd7f8bb0bb4f01ba2b730ac0b556df-snus.vercel.app/api/webhook"
+  }
+}

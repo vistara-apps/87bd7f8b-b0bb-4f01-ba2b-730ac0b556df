@@ -1,0 +1,14 @@
+{
+  "name": "ETH Predictor",
+  "description": "ETH Predictor is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://87bd7f8b-b0bb-4f01-ba2b-730ac0b556df.vercel.app",
+  "properties": {
+    "app": {
+      "name": "ETH Predictor",
+      "description": "ETH Predictor is a Base Mini App built with Zara.",
+      "url": "https://87bd7f8b-b0bb-4f01-ba2b-730ac0b556df.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
